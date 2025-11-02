@@ -1,0 +1,12 @@
+{
+  "name": "cineplus-app",
+  "version": "1.0.0",
+  "description": "App de películas estilo Prime Video",
+  "main": "index.html",
+  "scripts": {
+    "dev": "echo 'Abrir index.html en el navegador'"
+  },
+  "keywords": ["movies", "pwa", "streaming"],
+  "author": "CinePlus",
+  "license": "MIT"
+}
